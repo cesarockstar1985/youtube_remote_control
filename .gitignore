@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.claude/
+
+# Credenciales y capturas de sesion del pareo con la TV (sensibles, locales)
+poc/tokens.json
+poc/bind-dump*.txt
