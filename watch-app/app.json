@@ -1,16 +1,16 @@
 {
   "configVersion": "v2",
   "app": {
-    "appId": 20000,
-    "appName": "Empty",
+    "appId": 1118406,
+    "appName": "YouTube Remote Control",
     "appType": "app",
     "version": {
       "code": 1,
       "name": "1.0.1"
     },
     "icon": "icon.png",
-    "vender": "zepp",
-    "description": "empty app"
+    "vender": "Cesar Peralta",
+    "description": "Controla YouTube en tu Smart TV desde tu reloj"
   },
   "permissions": [],
   "runtime": {
@@ -50,7 +50,7 @@
   },
   "i18n": {
     "en-US": {
-      "appName": "Empty"
+      "appName": "YouTube Remote Control"
     }
   },
   "defaultLanguage": "en-US"
